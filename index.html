@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mecabort - Modelo de Bohr</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f5f5;
+            color: #222;
+        }
+        header {
+            display: flex;
+            align-items: center;
+            background: #0c2a66;
+            color: white;
+            padding: 10px 20px;
+        }
+        header img {
+            height: 50px;
+            margin-right: 15px;
+        }
+        header h1 {
+            font-size: 28px;
+            margin: 0;
+            font-weight: 700;
+        }
+        main {
+            padding: 20px;
+            max-width: 1100px;
+            margin: auto;
+            background: white;
+            border-radius: 10px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        h2 {
+            color: #0c2a66;
+            border-left: 6px solid #0c2a66;
+            padding-left: 10px;
+        }
+        .elemento {
+            background: #e7ecf5;
+            padding: 8px;
+            margin: 3px 0;
+            border-radius: 5px;
+        }
+        .lista-elementos {
+            columns: 2;
+            column-gap: 30px;
+        }
+        .img-text-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin: 15px 0;
+        }
+        .img-text-row img {
+            width: 260px;
+            border-radius: 10px;
+            flex-shrink: 0;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+        .img-text-row div {
+            flex: 1;
+        }
+        @media(max-width: 800px){
+            .lista-elementos {
+                columns: 1;
+            }
+            .img-text-row {
+                flex-direction: column;
+                text-align: center;
+            }
+            .img-text-row img {
+                margin: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <img src="LOGO.png" alt="Logo Mecabort">
+    <h1>Mecabort</h1>
+</header>
+<main>
+
+<h2>¿Qué es el Modelo de Bohr?</h2>
+<div class="img-text-row">
+    <img src="modelo-bohr1.png" alt="Modelo de Bohr 1">
+    <div>
+        <p>
+        El Modelo de Bohr es una teoría atómica desarrollada en 1913 por el físico danés 
+        Niels Bohr para explicar cómo están organizados los electrones en el átomo y cómo 
+        los átomos emiten y absorben energía.
+        </p>
+        <p>
+        Bohr propuso que los electrones no se mueven libremente, sino que ocupan 
+        <strong>órbitas fijas llamadas niveles o capas de energía</strong>. Estos niveles 
+        se representan con las letras K, L, M, N, O, P y Q, y cada uno corresponde a una 
+        cantidad específica de energía.
+        </p>
+        <p>
+        Cada capa tiene un número máximo de electrones permitidos según su energía. 
+        Esta estructura explica por qué los elementos tienen propiedades químicas distintas.
+        </p>
+        <p>
+        Una de las ideas más importantes del Modelo de Bohr son los 
+        <strong>saltos cuánticos</strong>: cuando un electrón absorbe energía, salta a un 
+        nivel superior; cuando regresa a un nivel inferior, libera energía en forma de 
+        luz. Esta teoría permitió explicar por primera vez el espectro del hidrógeno y 
+        marcó el inicio del desarrollo de la mecánica cuántica.
+        </p>
+    </div>
+</div>
+
+<h2>¿Quién creó el Modelo de Bohr?</h2>
+<div class="img-text-row">
+    <img src="niels-bohr.jpg" alt="Niels Bohr">
+    <div>
+        <p>
+        El Modelo de Bohr fue creado por <strong>Niels Henrik David Bohr (1885–1962)</strong>, 
+        uno de los físicos más importantes del siglo XX y una figura clave en el nacimiento 
+        de la mecánica cuántica. Nació en Copenhague, Dinamarca.
+        </p>
+        <p>
+        Bohr estudió física en la Universidad de Copenhague y luego trabajó con J.J. Thomson 
+        y Ernest Rutherford, quienes contribuyeron al desarrollo del modelo atómico moderno.
+        </p>
+        <p>
+        En 1913 publicó los artículos donde explicaba su modelo basado en niveles de energía 
+        cuantizados. Este avance le valió el <strong>Premio Nobel de Física en 1922</strong>.
+        </p>
+        <p>
+        Después de crear su modelo atómico, Bohr desempeñó un papel crucial en el desarrollo 
+        de la mecánica cuántica y en la formulación del principio de complementariedad y la 
+        interpretación de Copenhague. Su instituto en Dinamarca se convirtió en un centro 
+        mundial para el estudio de la física cuántica, donde trabajaron científicos como 
+        Heisenberg, Pauli y Fermi.
+        </p>
+    </div>
+</div>
+
+<h2>Organización de los niveles K, L, M, N, O, P, Q</h2>
+<div class="img-text-row">
+    <div>
+        <ul>
+            <li><strong>K</strong> → Nivel 1 (máx. 2 electrones)</li>
+            <li><strong>L</strong> → Nivel 2 (máx. 8 electrones)</li>
+            <li><strong>M</strong> → Nivel 3 (máx. 18 electrones)</li>
+            <li><strong>N</strong> → Nivel 4 (máx. 32 electrones)</li>
+            <li><strong>O</strong> → Nivel 5 (máx. 32 electrones)</li>
+            <li><strong>P</strong> → Nivel 6 (máx. 18 electrones)</li>
+            <li><strong>Q</strong> → Nivel 7 (máx. 8 electrones)</li>
+        </ul>
+    </div>
+    <img src="modelo-bohr2.png" alt="Modelo de Bohr 2">
+</div>
+
+<h2>Modelo de Bohr de los 118 Elementos</h2>
+<p><i>Formato: Elemento — K=?, L=?, M=?, N=?, O=?, P=?, Q=?</i></p>
+<div class="lista-elementos">
+     <div class="elemento">1. H — K=1</div>
+<div class="elemento">2. He — K=2</div>
+<div class="elemento">3. Li — K=2, L=1</div>
+<div class="elemento">4. Be — K=2, L=2</div>
+<div class="elemento">5. B — K=2, L=3</div>
+<div class="elemento">6. C — K=2, L=4</div>
+<div class="elemento">7. N — K=2, L=5</div>
+<div class="elemento">8. O — K=2, L=6</div>
+<div class="elemento">9. F — K=2, L=7</div>
+<div class="elemento">10. Ne — K=2, L=8</div>
+<div class="elemento">11. Na — K=2, L=8, M=1</div>
+<div class="elemento">12. Mg — K=2, L=8, M=2</div>
+<div class="elemento">13. Al — K=2, L=8, M=3</div>
+<div class="elemento">14. Si — K=2, L=8, M=4</div>
+<div class="elemento">15. P — K=2, L=8, M=5</div>
+<div class="elemento">16. S — K=2, L=8, M=6</div>
+<div class="elemento">17. Cl — K=2, L=8, M=7</div>
+<div class="elemento">18. Ar — K=2, L=8, M=8</div>
+<div class="elemento">19. K — K=2, L=8, M=8, N=1</div>
+<div class="elemento">20. Ca — K=2, L=8, M=8, N=2</div>
+<div class="elemento">21. Sc — K=2, L=8, M=9, N=2</div>
+<div class="elemento">22. Ti — K=2, L=8, M=10, N=2</div>
+<div class="elemento">23. V — K=2, L=8, M=11, N=2</div>
+<div class="elemento">24. Cr — K=2, L=8, M=13, N=1</div>
+<div class="elemento">25. Mn — K=2, L=8, M=13, N=2</div>
+<div class="elemento">26. Fe — K=2, L=8, M=14, N=2</div>
+<div class="elemento">27. Co — K=2, L=8, M=15, N=2</div>
+<div class="elemento">28. Ni — K=2, L=8, M=16, N=2</div>
+<div class="elemento">29. Cu — K=2, L=8, M=18, N=1</div>
+<div class="elemento">30. Zn — K=2, L=8, M=18, N=2</div>
+<div class="elemento">31. Ga — K=2, L=8, M=18, N=3</div>
+<div class="elemento">32. Ge — K=2, L=8, M=18, N=4</div>
+<div class="elemento">33. As — K=2, L=8, M=18, N=5</div>
+<div class="elemento">34. Se — K=2, L=8, M=18, N=6</div>
+<div class="elemento">35. Br — K=2, L=8, M=18, N=7</div>
+<div class="elemento">36. Kr — K=2, L=8, M=18, N=8</div>
+<div class="elemento">37. Rb — K=2, L=8, M=18, N=8, O=1</div>
+<div class="elemento">38. Sr — K=2, L=8, M=18, N=8, O=2</div>
+<div class="elemento">39. Y — K=2, L=8, M=18, N=9, O=2</div>
+<div class="elemento">40. Zr — K=2, L=8, M=18, N=10, O=2</div>
+<div class="elemento">41. Nb — K=2, L=8, M=18, N=12, O=1</div>
+<div class="elemento">42. Mo — K=2, L=8, M=18, N=13, O=1</div>
+<div class="elemento">43. Tc — K=2, L=8, M=18, N=13, O=2</div>
+<div class="elemento">44. Ru — K=2, L=8, M=18, N=15, O=1</div>
+<div class="elemento">45. Rh — K=2, L=8, M=18, N=16, O=1</div>
+<div class="elemento">46. Pd — K=2, L=8, M=18, N=18</div>
+<div class="elemento">47. Ag — K=2, L=8, M=18, N=18, O=1</div>
+<div class="elemento">48. Cd — K=2, L=8, M=18, N=18, O=2</div>
+<div class="elemento">49. In — K=2, L=8, M=18, N=18, O=3</div>
+<div class="elemento">50. Sn — K=2, L=8, M=18, N=18, O=4</div>
+<div class="elemento">51. Sb — K=2, L=8, M=18, N=18, O=5</div>
+<div class="elemento">52. Te — K=2, L=8, M=18, N=18, O=6</div>
+<div class="elemento">53. I — K=2, L=8, M=18, N=18, O=7</div>
+<div class="elemento">54. Xe — K=2, L=8, M=18, N=18, O=8</div>
+<div class="elemento">55. Cs — K=2, L=8, M=18, N=18, O=8, P=1</div>
+<div class="elemento">56. Ba — K=2, L=8, M=18, N=18, O=8, P=2</div>
+<div class="elemento">57. La — K=2, L=8, M=18, N=18, O=9, P=2</div>
+<div class="elemento">58. Ce — K=2, L=8, M=18, N=19, O=9, P=2</div>
+<div class="elemento">59. Pr — K=2, L=8, M=21, N=18, O=9, P=2</div>
+<div class="elemento">60. Nd — K=2, L=8, M=22, N=18, O=9, P=2</div>
+<div class="elemento">61. Pm — K=2, L=8, M=23, N=18, O=9, P=2</div>
+<div class="elemento">62. Sm — K=2, L=8, M=24, N=18, O=9, P=2</div>
+<div class="elemento">63. Eu — K=2, L=8, M=25, N=18, O=9, P=2</div>
+<div class="elemento">64. Gd — K=2, L=8, M=25, N=20, O=9, P=2</div>
+<div class="elemento">65. Tb — K=2, L=8, M=27, N=20, O=9, P=2</div>
+<div class="elemento">66. Dy — K=2, L=8, M=28, N=20, O=9, P=2</div>
+<div class="elemento">67. Ho — K=2, L=8, M=29, N=20, O=9, P=2</div>
+<div class="elemento">68. Er — K=2, L=8, M=30, N=20, O=9, P=2</div>
+<div class="elemento">69. Tm — K=2, L=8, M=31, N=20, O=9, P=2</div>
+<div class="elemento">70. Yb — K=2, L=8, M=32, N=20, O=9, P=2</div>
+<div class="elemento">71. Lu — K=2, L=8, M=32, N=21, O=9, P=2</div>
+<div class="elemento">72. Hf — K=2, L=8, M=32, N=22, O=9, P=2</div>
+<div class="elemento">73. Ta — K=2, L=8, M=32, N=23, O=9, P=2</div>
+<div class="elemento">74. W — K=2, L=8, M=32, N=24, O=9, P=2</div>
+<div class="elemento">75. Re — K=2, L=8, M=32, N=25, O=9, P=2</div>
+<div class="elemento">76. Os — K=2, L=8, M=32, N=26, O=9, P=2</div>
+<div class="elemento">77. Ir — K=2, L=8, M=32, N=27, O=9, P=2</div>
+<div class="elemento">78. Pt — K=2, L=8, M=32, N=28, O=9, P=2</div>
+<div class="elemento">79. Au — K=2, L=8, M=32, N=30, O=9, P=2</div>
+<div class="elemento">80. Hg — K=2, L=8, M=32, N=32, O=8, P=2</div>
+<div class="elemento">81. Tl — K=2, L=8, M=32, N=32, O=8, P=3</div>
+<div class="elemento">82. Pb — K=2, L=8, M=32, N=32, O=8, P=4</div>
+<div class="elemento">83. Bi — K=2, L=8, M=32, N=32, O=8, P=5</div>
+<div class="elemento">84. Po — K=2, L=8, M=32, N=32, O=8, P=6</div>
+<div class="elemento">85. At — K=2, L=8, M=32, N=32, O=8, P=7</div>
+<div class="elemento">86. Rn — K=2, L=8, M=32, N=32, O=8, P=8</div>
+<div class="elemento">87. Fr — K=2, L=8, M=32, N=32, O=8, P=8, Q=1</div>
+<div class="elemento">88. Ra — K=2, L=8, M=32, N=32, O=8, P=8, Q=2</div>
+<div class="elemento">89. Ac — K=2, L=8, M=32, N=32, O=9, P=8, Q=2</div>
+<div class="elemento">90. Th — K=2, L=8, M=32, N=32, O=10, P=8, Q=2</div>
+<div class="elemento">91. Pa — K=2, L=8, M=32, N=32, O=11, P=8, Q=2</div>
+<div class="elemento">92. U — K=2, L=8, M=32, N=32, O=12, P=8, Q=2</div>
+<div class="elemento">93. Np — K=2, L=8, M=32, N=32, O=13, P=8, Q=2</div>
+<div class="elemento">94. Pu — K=2, L=8, M=32, N=32, O=14, P=8, Q=2</div>
+<div class="elemento">95. Am — K=2, L=8, M=32, N=32, O=15, P=8, Q=2</div>
+<div class="elemento">96. Cm — K=2, L=8, M=32, N=32, O=16, P=8, Q=2</div>
+<div class="elemento">97. Bk — K=2, L=8, M=32, N=32, O=17, P=8, Q=2</div>
+<div class="elemento">98. Cf — K=2, L=8, M=32, N=32, O=18, P=8, Q=2</div>
+<div class="elemento">99. Es — K=2, L=8, M=32, N=32, O=19, P=8, Q=2</div>
+<div class="elemento">100. Fm — K=2, L=8, M=32, N=32, O=20, P=8, Q=2</div>
+<div class="elemento">101. Md — K=2, L=8, M=32, N=32, O=21, P=8, Q=2</div>
+<div class="elemento">102. No — K=2, L=8, M=32, N=32, O=22, P=8, Q=2</div>
+<div class="elemento">103. Lr — K=2, L=8, M=32, N=32, O=23, P=8, Q=2</div>
+<div class="elemento">104. Rf — K=2, L=8, M=32, N=32, O=24, P=8, Q=2</div>
+<div class="elemento">105. Db — K=2, L=8, M=32, N=32, O=25, P=8, Q=2</div>
+<div class="elemento">106. Sg — K=2, L=8, M=32, N=32, O=26, P=8, Q=2</div>
+<div class="elemento">107. Bh — K=2, L=8, M=32, N=32, O=27, P=8, Q=2</div>
+<div class="elemento">108. Hs — K=2, L=8, M=32, N=32, O=28, P=8, Q=2</div>
+<div class="elemento">109. Mt — K=2, L=8, M=32, N=32, O=29, P=8, Q=2</div>
+<div class="elemento">110. Ds — K=2, L=8, M=32, N=32, O=30, P=8, Q=2</div>
+<div class="elemento">111. Rg — K=2, L=8, M=32, N=32, O=31, P=8, Q=2</div>
+<div class="elemento">112. Cn — K=2, L=8, M=32, N=32, O=32, P=8, Q=2</div>
+<div class="elemento">113. Nh — K=2, L=8, M=32, N=32, O=32, P=8, Q=3</div>
+<div class="elemento">114. Fl — K=2, L=8, M=32, N=32, O=32, P=8, Q=4</div>
+<div class="elemento">115. Mc — K=2, L=8, M=32, N=32, O=32, P=8, Q=5</div>
+<div class="elemento">116. Lv — K=2, L=8, M=32, N=32, O=32, P=8, Q=6</div>
+<div class="elemento">117. Ts — K=2, L=8, M=32, N=32, O=32, P=8, Q=7</div>
+<div class="elemento">118. Og — K=2, L=8, M=32, N=32, O=32, P=8, Q=8</div>
+</main>
+</body>
+</html>
